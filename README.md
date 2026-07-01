@@ -28,7 +28,7 @@ Me gusta resolver problemas pensando primero en la lógica antes que en el códi
 
 ## 📊 Estadísticas
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=yenico623&show_icons=true&theme=default&hide_title=false" alt="Estadísticas de GitHub" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=yenico623&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Estadísticas de GitHub" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yenico623" alt="Racha de contribuciones" height="165"/>
 </p>
 
