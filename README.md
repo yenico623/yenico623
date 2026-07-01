@@ -28,12 +28,12 @@ Me gusta resolver problemas pensando primero en la lógica antes que en el códi
 
 ## 📊 Estadísticas
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=yenico623&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Estadísticas de GitHub" height="165"/>
+ 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yenico623" alt="Racha de contribuciones" height="165"/>
 </p>
 
 ## 🌐 Conecta conmigo
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/yenifer-yurley-cortez-montañez-ba25293aa" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
